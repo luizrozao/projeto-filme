@@ -21,3 +21,6 @@ Github: Para publicar e armazenar o projeto.
 
 ## 📌 Breve descrição da página desenvolvida
 A página desenvolvida apresenta informações sobre o filme escolhido, como título, imagem, sinopse e outras informações relevantes. O projeto busca criar uma página simples, organizada e visualmente agradável, utilizando HTML.
+
+## Link do site
+http://127.0.0.1:5500/index.html
